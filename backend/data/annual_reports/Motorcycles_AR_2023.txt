@@ -1,0 +1,5 @@
+TVS Motor 2023
+Rubber cost dependency is 14%. Inventory buffer: 2.2 months. 
+
+Hero MotoCorp 2023
+Rubber dependency is 12%, but we use a dual_sourcing strategy (procuring from MRF and CEAT) acting as a hedge.

@@ -24,9 +24,9 @@ from backend.app.services.graph_builder import ingest_all
 
 
 def run(pdf_dir: str, chunk_size: int = 5):
-    pdf_files = sorted(glob.glob(os.path.join(pdf_dir, "*.pdf")))
+    pdf_files = sorted(glob.glob(os.path.join(pdf_dir, "*.pdf")) + glob.glob(os.path.join(pdf_dir, "*.txt")))
     if not pdf_files:
-        print(f"⚠️  No PDFs found in {pdf_dir}")
+        print(f"⚠️  No files found in {pdf_dir}")
         return
 
     print(f"📄 Found {len(pdf_files)} PDF(s) in {pdf_dir}\n")

@@ -1,0 +1,13 @@
+ANNUAL REPORT 2023
+TATA MOTORS LIMITED
+
+RISK FACTORS AND COMMODITY EXPOSURE
+
+Electric Vehicle Division - Raw Material Dependencies
+As Tata Motors accelerates its transition towards Sustainable Mobility, our dependency on critical minerals like Lithium, Cobalt, and Nickel has increased. Lithium, in particular, represents a 15% overall cost dependency for our EV division. 
+
+Strategic Hedging and Inventory Management
+To mitigate the inherent volatility in global lithium markets and arbitrary export restrictions from regions such as Chile and Australia, the company has implemented robust risk dampening strategies. Foremost, we maintain a stringent inventory_buffer policy, ensuring a minimum of 4.5 months of protected supply of cell-level materials at all times. 
+
+Dual Sourcing Strategy
+Furthermore, we employ a dual_sourcing approach for our battery packs, procuring from both domestic cell manufacturers (Tata AutoComp) and international suppliers (LG Chem), effectively hedging against localized supply shocks.

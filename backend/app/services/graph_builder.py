@@ -79,6 +79,8 @@ def _merge_suppliers(extraction: dict, document_name: str):
     """Create Supplier nodes and SUPPLIES / SOURCED_FROM edges."""
     company = extraction.get("company_name", "Unknown")
     for sup in extraction.get("suppliers", []):
+        if not sup.get("name"):
+            continue
         # Merge supplier
         Neo4jClient.run_query(
             """

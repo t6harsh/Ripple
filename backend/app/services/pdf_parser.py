@@ -21,6 +21,14 @@ def extract_pages(pdf_path: str) -> List[Tuple[int, str]]:
         raise FileNotFoundError(f"PDF not found: {pdf_path}")
 
     pages: List[Tuple[int, str]] = []
+    
+    if pdf_path.endswith('.txt'):
+        with open(pdf_path, 'r', encoding='utf-8') as f:
+            content = f.read()
+            # For simplicity, treat the whole txt file as Page 1 or split by some delimiter
+            pages.append((1, content.strip()))
+        return pages
+
     with pdfplumber.open(pdf_path) as pdf:
         for i, page in enumerate(pdf.pages):
             text = page.extract_text() or ""

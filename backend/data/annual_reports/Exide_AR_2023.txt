@@ -1,0 +1,12 @@
+ANNUAL SHAREHOLDER DISCLOSURE 2023-2024
+EXIDE INDUSTRIES LIMITED
+
+MANAGEMENT DISCUSSION AND ANALYSIS
+
+Supply Chain Resilience & Raw Material Risks
+The global battery manufacturing industry is heavily dependent on specific raw materials. For Exide, Lead and Graphite remain central to our cost of goods sold. In the current fiscal, Graphite constitutes approximately 22% of our total raw material dependency profile. While we source high-quality graphite globally, currently 85% of our supply chain for this node traces back to refining facilities in China. 
+
+Inventory Buffer Strategy
+Due to the concentrated nature of global graphite supply, Exide management continuously monitors geopolitical risks. However, our current inventory buffer policies dictate a holding of only 1.5 months of raw graphite on-site to optimize working capital. This translates to an elevated exposure if export restrictions were to be abruptly imposed by primary source nations. 
+
+We are actively exploring secondary sourcing out of Australia and Africa to dampen this dependency over the next 36 months, but immediate short-term supply shocks remain a material risk.

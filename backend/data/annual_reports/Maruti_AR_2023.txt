@@ -1,0 +1,12 @@
+MARUTI SUZUKI INDIA LIMITED
+INTEGRATED REPORT 2023-24
+
+PROCUREMENT AND SUPPLY CHAIN DISCLOSURES
+
+Commodity Risks
+Automotive manufacturing relies heavily on the availability of high-grade steel. For Maruti Suzuki, steel purchases consistently account for the largest share of commodity expenditure, representing roughly a 32% cost dependency. Global steel price surges directly impact our gross margins.
+
+Mitigation and Dampening Logic
+We do not hold excessive raw inventory on-site, as our manufacturing processes are intensely optimized for Just-In-Time (JIT) production. Our inventory buffer for raw steel is typically only 0.8 months. 
+
+However, we are significantly hedged against supply disruptions through deep dual_sourcing contracts. We procure 100% of our domestic steel through parallel, long-term locked-price agreements with both Tata Steel and JSW Steel. This mitigates supply shortages; if one supplier faces a crisis, production shifts allocation immediately to the secondary node.

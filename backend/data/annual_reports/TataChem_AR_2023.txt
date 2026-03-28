@@ -1,0 +1,2 @@
+Tata Chemicals Annual Report 2023
+Graphite exposure: We use graphite for specific processes (10% dependency). However, our inventory_buffer policy ensures a strategic stockpile of 6 months, protecting us from short-term restrictions.

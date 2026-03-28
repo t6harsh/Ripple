@@ -20,13 +20,11 @@ from backend.app.models.schemas import ImpactEntry
 def _get_exposed_companies(commodities: List[str]) -> list:
     """
     Find all companies that DEPENDS_ON any of the given commodities.
-    Returns list of dicts: company, commodity, dependency_pct,
-                           source_page, source_document,
-                           inventory_months, sector, ticker.
+    Uses case-insensitive CONTAINS for fuzzy matching.
     """
     query = """
     MATCH (c:Company)-[r:DEPENDS_ON]->(m:Commodity)
-    WHERE m.name IN $commodities
+    WHERE ANY(commodity IN $commodities WHERE toLower(m.name) CONTAINS toLower(commodity))
     RETURN c.name               AS company,
            c.sector             AS sector,
            c.ticker             AS ticker,
@@ -43,12 +41,11 @@ def _get_exposed_companies(commodities: List[str]) -> list:
 def _get_hedged_companies(commodities: List[str]) -> list:
     """
     Find all companies that have HEDGED_AGAINST any of the commodities.
-    Returns list of dicts: company, commodity, hedge_type, description,
-                           source_page, source_document.
+    Uses case-insensitive CONTAINS for fuzzy matching.
     """
     query = """
     MATCH (c:Company)-[h:HEDGED_AGAINST]->(m:Commodity)
-    WHERE m.name IN $commodities
+    WHERE ANY(commodity IN $commodities WHERE toLower(m.name) CONTAINS toLower(commodity))
     RETURN c.name           AS company,
            m.name           AS commodity,
            h.hedge_type     AS hedge_type,

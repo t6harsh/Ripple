@@ -11,16 +11,7 @@ Output: { "commodity": "Graphite", "region": "China",
 import json
 from google import genai
 from google.genai import types
-from backend.app.config import settings
-
-_client = None
-
-
-def _get_client():
-    global _client
-    if _client is None:
-        _client = genai.Client(api_key=settings.GOOGLE_API_KEY)
-    return _client
+from backend.app.services.api_keys import get_random_api_key
 
 
 HEADLINE_SYSTEM_PROMPT = """\
@@ -55,7 +46,7 @@ def parse_headline(headline: str) -> dict:
         dict with keys: commodity, region, event_type, severity,
                         affected_commodities, summary
     """
-    client = _get_client()
+    client = genai.Client(api_key=get_random_api_key())
 
     response = client.models.generate_content(
         model="gemini-2.5-flash",
