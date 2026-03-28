@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ripple – AI-powered supply chain risk sentinel for financial journalists." />
+  <title>Ripple | The Economic Times Intel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗞️</text></svg>" />
+</head>
+<body>
+
+<div class="grid-layout">
+  <!-- ── Masthead ──────────────────────────────────── -->
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="date-issue" id="current-date">Vol. 1 — No. 1</div>
+      <div class="edition">Global Supply Edition</div>
+    </div>
+    <h1 class="logo-text">RIPPLE</h1>
+    <div class="sub-masthead">
+      <p class="tagline">SUPPLY CHAIN RISK SENTINEL FOR THE ECONOMIC TIMES</p>
+      <p class="powered-by">ALGORITHMIC INTEL // GRAPHRAG COGNITIVE ENGINE</p>
+    </div>
+  </header>
+
+  <!-- ── Top Stats (Ticker) ───────────────────────── -->
+  <div class="ticker-bar">
+    <div class="ticker-item">COMPANIES <span class="val" id="stat-companies">--</span></div>
+    <div class="ticker-item">COMMODITIES <span class="val" id="stat-commodities">--</span></div>
+    <div class="ticker-item">SUPPLIERS <span class="val" id="stat-suppliers">--</span></div>
+    <div class="ticker-item">EDGES <span class="val" id="stat-edges">--</span></div>
+  </div>
+
+  <!-- ── Two Column Layout ─────────────────────────── -->
+  <main class="main-content">
+    
+    <!-- Left Col: Input & Scenarios -->
+    <section class="col-input">
+      <h2 class="section-title">BREAKING INTEL // ALERTS</h2>
+      <div class="input-block">
+        <label for="headline-input" class="mono-label">>> INPUT TERMINAL STRING </label>
+        <textarea id="headline-input" placeholder=">> Awaiting breaking headline... e.g. China restricts Graphite exports" rows="3"></textarea>
+      </div>
+      <button class="btn-execute" id="btn-analyse">
+        <span class="btn-text">EXECUTE ANALYSIS</span>
+        <span class="btn-progress"></span>
+      </button>
+
+      <div class="scenarios-block">
+        <h3 class="mono-label">>> QUICK LOAD SCENARIOS</h3>
+        <div class="scenario-links" id="scenario-chips">
+          <button class="chip" data-headline="China bans Graphite exports">[01] CHN GRAPHITE BAN</button>
+          <button class="chip" data-headline="Red Sea shipping crisis disrupts Crude Oil supply">[02] RED SEA CRISIS</button>
+          <button class="chip" data-headline="Global Steel prices surge 40% amid supply shortage">[03] STEEL PRICE SURGE</button>
+          <button class="chip" data-headline="Lithium supply disrupted by Chile export restrictions">[04] LITHIUM SHOCK</button>
+          <button class="chip" data-headline="Rubber shortage as Southeast Asian floods hit plantations">[05] RUBBER SHORTAGE</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Col: Results Dossier -->
+    <section class="col-results" id="results-area">
+      <h2 class="section-title">IMPACT DOSSIER // OUTPUT</h2>
+      
+      <div class="empty-dossier" id="empty-state">
+        <div class="empty-icon">[ AWAITING DATA ]</div>
+        <p>System idle. Please supply a headline to generate the risk matrix.</p>
+      </div>
+      
+      <div class="dossier-hidden" id="impact-container"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
