@@ -28,3 +28,5 @@ backend/data/annual_reports/*.pdf
 # Project docs
 ripple.txt
 ripple.pdf
+demo_pitch_script.md
+PitchDeck.pptx

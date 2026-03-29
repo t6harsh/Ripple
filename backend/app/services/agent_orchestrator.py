@@ -17,7 +17,7 @@ from backend.app.services.headline_analyser import parse_headline
 from backend.app.services.risk_analyser import _get_exposed_companies, _get_hedged_companies, _build_hedge_lookup, _make_citation
 from backend.app.services.api_keys import get_random_api_key
 
-model_id = "gemini-2.5-flash"
+model_id = "gemini-3.1-flash-lite-preview"
 
 
 class DirectorAgent:

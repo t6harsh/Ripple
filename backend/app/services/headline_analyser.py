@@ -49,7 +49,7 @@ def parse_headline(headline: str) -> dict:
     client = genai.Client(api_key=get_random_api_key())
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.1-flash-lite-preview",
         contents=f"Headline: {headline}",
         config=types.GenerateContentConfig(
             system_instruction=HEADLINE_SYSTEM_PROMPT,
