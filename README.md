@@ -1,6 +1,6 @@
 # RIPPLE
 
-### Supply Chain Risk Sentinel for The Economic Times
+### Supply Chain Risk Sentinel
 
 ---
 
@@ -265,4 +265,3 @@ Ripple/
 
 ---
 
-Built for The Economic Times GenAI Hackathon 2025.
